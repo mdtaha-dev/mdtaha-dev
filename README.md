@@ -1,42 +1,23 @@
-<!-- README.md — Mohammed Taha -->
-# Mohammed Taha
-**Fullstack Developer · Cyber Security · India**
+<div align="center">
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Hi, I&#x27;m Mohammed Taha"></picture>
 
-### Who am I
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" width="100%" alt="About me"></picture>
 
-I build things at the intersection of AI, security, and frontend, tools that are fast to use and not painful to look at. Four years of freelance video editing runs alongside, which keeps me honest about what good output actually feels like.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
----
+<a href="https://github.com/mdtaha-dev/SecureScope"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-securescope-dark.svg"><img src="assets/project-securescope-light.svg" width="49%" alt="SecureScope"></picture></a>&nbsp;<a href="https://github.com/mdtaha-dev/Vibekit-Studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-vibekit-studio-dark.svg"><img src="assets/project-vibekit-studio-light.svg" width="49%" alt="Vibekit-Studio"></picture></a>
 
-### Projects I have worked on
+<a href="https://github.com/mdtaha-dev/Threat-Intelligence-Research-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-threat-intelligence-research-agent-dark.svg"><img src="assets/project-threat-intelligence-research-agent-light.svg" width="49%" alt="Threat-Intelligence-Research-Agent"></picture></a>&nbsp;<a href="https://github.com/mdtaha-dev/QuizNow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-quiznow-dark.svg"><img src="assets/project-quiznow-light.svg" width="49%" alt="QuizNow"></picture></a>
 
-| Project | Stack | Status |
-|---|---|---|
-| [Vibekit Studio](https://github.com/mdtaha-dev/Vibekit-Studio) | Creative page builder · 6 design themes · one-click publish | [Live](https://vibe-kit-studio.netlify.app/) |
-| [SecureScope](https://github.com/mdtaha-dev/SecureScope) | React + FastAPI + Groq AI — AI security log analyzer | [Live](https://securescope.vercel.app/) |
-| [Threat Intelligence Agent](https://github.com/mdtaha-dev/Threat-Intelligence-Research-Agent) | LangChain ReAct · LLaMA 3.3 70B · MITRE ATT&CK + NVD APIs | [Live](https://threat-intelligence-research-agent-avz5rnw2j6th6vjnmfbkfz.streamlit.app/) |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
-### What tools I use
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
-**Frontend** — React · Tailwind CSS · Vite
+<a href="https://example.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="My website"></picture></a>&nbsp;&nbsp;<a href="https://github.com/mdtaha-dev?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
 
-**Backend / AI** — Python · FastAPI · LangChain · Groq · Streamlit · PHP
+<a href="https://metawka.github.io/expressive-profile/?from=mdtaha-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
-**Database** — PostgreSQL · MySQL
-
-**Deployment** — Netlify · Vercel · Render · Streamlit Community Cloud
-
-**Creative** — Adobe Premiere Pro · After Effects · DaVinci Resolve
-
-**Cloud / Security** — GCP · Kali Linux · Nmap · Burp Suite
-
----
-
-### How to reach me
-
-- LinkedIn: [in/mohammedtahaa](https://www.linkedin.com/in/mohammedtahaa/)
-- Email: mohammedtaha.hashmi@gmail.com
+</div>
