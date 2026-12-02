@@ -8,22 +8,23 @@
   "iconFill": true,
   "order": [
     "hero",
-    "socials",
     "about",
     "stack",
     "projects",
     "stats",
-    "streak",
     "wave",
+    "streak",
+    "socials",
     "buttons"
   ],
   "hidden": [
-    "socials"
+    "socials",
+    "buttons"
   ],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Mohammed Taha",
-    "subtitle": "I build websites and security automations",
+    "subtitle": "I build websites and security automatitons",
     "typing": true,
     "avatarShape": "pill",
     "chips": [
@@ -157,7 +158,7 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://mdtaha-dev-site.vercel.app/",
+        "url": "https://example.com",
         "style": "filled"
       },
       {
