@@ -1,0 +1,440 @@
+{
+ "key": "4cfe8418",
+ "stars": 26,
+ "contributions": 462,
+ "repos": 28,
+ "followers": 109,
+ "languages": [
+  [
+   "JavaScript",
+   391321
+  ],
+  [
+   "TypeScript",
+   248875
+  ],
+  [
+   "Jupyter Notebook",
+   229349
+  ],
+  [
+   "CSS",
+   101968
+  ],
+  [
+   "Python",
+   83854
+  ],
+  [
+   "HTML",
+   57657
+  ],
+  [
+   "EJS",
+   39929
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 3,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 6,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 2,
+    "day": 6,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 12,
+  "longest": 21
+ },
+ "pins": [
+  {
+   "name": "Vibekit-Studio",
+   "url": "https://github.com/mdtaha-dev/Vibekit-Studio",
+   "text": "VibeKit Studio is a creative page builder that lets you pick from 6 design themes, build a structured mini-site with a live editor, and publish it to a public URL in one click.",
+   "fork": false,
+   "stars": 6,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "SecureScope",
+   "url": "https://github.com/mdtaha-dev/SecureScope",
+   "text": "SecureScope is an AI-powered security log analyzer built with React, FastAPI, and Groq AI. Users paste raw SSH/auth server logs and receive an instant structured threat report, including flagged suspicious events, severity scores, attack classifications, and plain-English recommendations. Built as a portfolio project targeting SOC Analyst roles.",
+   "fork": false,
+   "stars": 7,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Threat-Intelligence-Research-Agent",
+   "url": "https://github.com/mdtaha-dev/Threat-Intelligence-Research-Agent",
+   "text": "Autonomous threat intelligence agent that queries MITRE ATT&CK and NVD APIs using a LangChain ReAct loop to research CVEs and attack techniques without manual input. Built with LLaMA 3.3 70B via Groq, deployed on Streamlit.",
+   "fork": false,
+   "stars": 7,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Youtube-To-Spotify-Converter",
+   "url": "https://github.com/mdtaha-dev/Youtube-To-Spotify-Converter",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Hacker-Themed-To-Do",
+   "url": "https://github.com/mdtaha-dev/Hacker-Themed-To-Do",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "QuizNow",
+   "url": "https://github.com/mdtaha-dev/QuizNow",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "Threat-Intelligence-Research-Agent",
+   "url": "https://github.com/mdtaha-dev/Threat-Intelligence-Research-Agent",
+   "text": "Autonomous threat intelligence agent that queries MITRE ATT&CK and NVD APIs using a LangChain ReAct loop to research CVEs and attack techniques without manual input. Built with LLaMA 3.3 70B via Groq, deployed on Streamlit.",
+   "fork": false,
+   "stars": 7,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "SecureScope",
+   "url": "https://github.com/mdtaha-dev/SecureScope",
+   "text": "SecureScope is an AI-powered security log analyzer built with React, FastAPI, and Groq AI. Users paste raw SSH/auth server logs and receive an instant structured threat report, including flagged suspicious events, severity scores, attack classifications, and plain-English recommendations. Built as a portfolio project targeting SOC Analyst roles.",
+   "fork": false,
+   "stars": 7,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Vibekit-Studio",
+   "url": "https://github.com/mdtaha-dev/Vibekit-Studio",
+   "text": "VibeKit Studio is a creative page builder that lets you pick from 6 design themes, build a structured mini-site with a live editor, and publish it to a public URL in one click.",
+   "fork": false,
+   "stars": 6,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "WebNow",
+   "url": "https://github.com/mdtaha-dev/WebNow",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "QuizNow",
+   "url": "https://github.com/mdtaha-dev/QuizNow",
+   "text": "",
+   "fork": false,
+   "stars": 3,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Eventra",
+   "url": "https://github.com/mdtaha-dev/Eventra",
+   "text": "Eventra is a comprehensive event management system that empowers organizers to create, manage, and track events seamlessly. Built with a modern tech stack featuring React frontend and Spring Boot backend, Eventra provides everything needed to run successful events from creation to post-event analytics.",
+   "fork": true,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Advent-of-Code-2026",
+   "url": "https://github.com/mdtaha-dev/Advent-of-Code-2026",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "hotel-management-system",
+   "url": "https://github.com/mdtaha-dev/hotel-management-system",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Kaggle-AI-Agents-Course",
+   "url": "https://github.com/mdtaha-dev/Kaggle-AI-Agents-Course",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Jupyter Notebook",
+   "topics": []
+  },
+  {
+   "name": "commitpulse",
+   "url": "https://github.com/mdtaha-dev/commitpulse",
+   "text": "A high-performance Next.js API that transforms raw GitHub contribution data into premium, 3D isometric monoliths. Featuring real-time GraphQL syncing, custom SVG filters, and deep theme customization",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "neovim-config",
+   "url": "https://github.com/mdtaha-dev/neovim-config",
+   "text": "Personal neovim config",
+   "fork": false,
+   "stars": 0,
+   "language": "Lua",
+   "topics": []
+  },
+  {
+   "name": "ZerithDB",
+   "url": "https://github.com/mdtaha-dev/ZerithDB",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "mdtaha-dev",
+   "url": "https://github.com/mdtaha-dev/mdtaha-dev",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Portfolio-Website",
+   "url": "https://github.com/mdtaha-dev/Portfolio-Website",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Nettacker",
+   "url": "https://github.com/mdtaha-dev/Nettacker",
+   "text": "Automated Penetration Testing Framework - Open-Source Vulnerability Scanner - Vulnerability Management",
+   "fork": true,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Pi-Bot",
+   "url": "https://github.com/mdtaha-dev/Pi-Bot",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "YourWatch",
+   "url": "https://github.com/mdtaha-dev/YourWatch",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Simple-Calculator",
+   "url": "https://github.com/mdtaha-dev/Simple-Calculator",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Hacker-Themed-To-Do",
+   "url": "https://github.com/mdtaha-dev/Hacker-Themed-To-Do",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "Weather-App",
+   "url": "https://github.com/mdtaha-dev/Weather-App",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "css-exercises",
+   "url": "https://github.com/mdtaha-dev/css-exercises",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "LegalEze",
+   "url": "https://github.com/mdtaha-dev/LegalEze",
+   "text": "Open-source legal document analyzer using Spring AI, Google Gemini, and PGVector. Simplifies contracts into plain English and detects legal risks.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Youtube-To-Spotify-Converter",
+   "url": "https://github.com/mdtaha-dev/Youtube-To-Spotify-Converter",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Pokemon-Collector",
+   "url": "https://github.com/mdtaha-dev/Pokemon-Collector",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "To-Do-List",
+   "url": "https://github.com/mdtaha-dev/To-Do-List",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "email-sender",
+   "url": "https://github.com/mdtaha-dev/email-sender",
+   "text": "Simple Python script to send emails using Gmail SMTP",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "expense-tracker",
+   "url": "https://github.com/mdtaha-dev/expense-tracker",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Simple-CRUD-in-Java",
+   "url": "https://github.com/mdtaha-dev/Simple-CRUD-in-Java",
+   "text": "Simple menu driven CRUD app made in Java",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  }
+ ]
+}
