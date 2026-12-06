@@ -18,13 +18,12 @@
     "buttons"
   ],
   "hidden": [
-    "socials",
-    "buttons"
+    "socials"
   ],
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Mohammed Taha",
-    "subtitle": "I build websites and security automatitons",
+    "subtitle": "I build websites and security automations",
     "typing": true,
     "avatarShape": "pill",
     "chips": [
@@ -34,7 +33,7 @@
       },
       {
         "icon": "code",
-        "label": "Python · JavaScript "
+        "label": "Python · JavaScript"
       }
     ]
   },
@@ -61,51 +60,21 @@
       {
         "title": "",
         "items": [
-          {
-            "icon": "brand:javascript",
-            "label": "JavaScript"
-          },
-          {
-            "icon": "brand:react",
-            "label": "React"
-          },
-          {
-            "icon": "brand:python",
-            "label": "Python"
-          },
-          {
-            "icon": "brand:fastapi",
-            "label": "Fast API"
-          }
+          { "icon": "brand:javascript", "label": "JavaScript" },
+          { "icon": "brand:react", "label": "React" },
+          { "icon": "brand:python", "label": "Python" },
+          { "icon": "brand:fastapi", "label": "Fast API" }
         ]
       },
       {
         "title": "Tools",
         "items": [
-          {
-            "icon": "brand:git",
-            "label": "Git"
-          },
-          {
-            "icon": "brand:github",
-            "label": "GitHub"
-          },
-          {
-            "icon": "brand:figma",
-            "label": "Figma"
-          },
-          {
-            "icon": "brand:claude",
-            "label": "Claude"
-          },
-          {
-            "icon": "brand:opencode",
-            "label": "Open Code"
-          },
-          {
-            "icon": "brand:docker",
-            "label": "Docker"
-          }
+          { "icon": "brand:git", "label": "Git" },
+          { "icon": "brand:github", "label": "GitHub" },
+          { "icon": "brand:figma", "label": "Figma" },
+          { "icon": "brand:claude", "label": "Claude" },
+          { "icon": "brand:opencode", "label": "Open Code" },
+          { "icon": "brand:docker", "label": "Docker" }
         ]
       }
     ]
@@ -136,18 +105,9 @@
   },
   "socials": {
     "items": [
-      {
-        "icon": "brand:telegram",
-        "url": "https://t.me/"
-      },
-      {
-        "icon": "brand:discord",
-        "url": "https://discord.com/"
-      },
-      {
-        "icon": "brand:x",
-        "url": "https://x.com/"
-      }
+      { "icon": "brand:telegram", "url": "https://t.me/" },
+      { "icon": "brand:discord", "url": "https://discord.com/" },
+      { "icon": "brand:x", "url": "https://x.com/" }
     ],
     "variant": "chip",
     "fill": "tonal",
@@ -158,13 +118,13 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://example.com",
+        "url": "https://mdtaha-dev-site.vercel.app/",
         "style": "filled"
       },
       {
         "icon": "book_2",
         "label": "All repositories",
-        "url": "",
+        "url": "https://github.com/mdtaha-dev?tab=repositories",
         "style": "tonal"
       }
     ]
