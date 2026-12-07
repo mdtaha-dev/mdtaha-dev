@@ -1,9 +1,9 @@
 {
- "key": "dafde061",
+ "key": "3a8921fe",
  "stars": 26,
  "contributions": 462,
  "repos": 28,
- "followers": 111,
+ "followers": 114,
  "languages": [
   [
    "JavaScript",
@@ -120,7 +120,11 @@
     "day": 7,
     "today": true
    },
-   null,
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
    null,
    null,
    null,
