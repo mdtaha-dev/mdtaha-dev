@@ -1,5 +1,5 @@
 {
- "key": "95023e82",
+ "key": "dafde061",
  "stars": 26,
  "contributions": 462,
  "repos": 28,
@@ -113,12 +113,12 @@
    {
     "c": 2,
     "day": 6,
-    "today": true
+    "today": false
    },
    {
     "c": 0,
     "day": 7,
-    "today": false
+    "today": true
    },
    null,
    null,
