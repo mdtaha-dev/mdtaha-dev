@@ -1,9 +1,9 @@
 {
- "key": "3a8921fe",
+ "key": "9992991c",
  "stars": 26,
  "contributions": 462,
  "repos": 28,
- "followers": 114,
+ "followers": 113,
  "languages": [
   [
    "JavaScript",
@@ -118,12 +118,12 @@
    {
     "c": 0,
     "day": 7,
-    "today": true
+    "today": false
    },
    {
     "c": 0,
     "day": 8,
-    "today": false
+    "today": true
    },
    null,
    null,
@@ -132,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 11,
+  "current": 0,
   "longest": 21
  },
  "pins": [
