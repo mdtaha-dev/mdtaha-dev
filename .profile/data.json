@@ -1,9 +1,9 @@
 {
- "key": "3b2db2b3",
+ "key": "21608072",
  "stars": 26,
  "contributions": 464,
  "repos": 28,
- "followers": 113,
+ "followers": 112,
  "languages": [
   [
    "JavaScript",
@@ -130,7 +130,11 @@
     "day": 9,
     "today": true
    },
-   null,
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
    null,
    null
   ]
