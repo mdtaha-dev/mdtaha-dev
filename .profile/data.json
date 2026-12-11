@@ -1,8 +1,8 @@
 {
- "key": "95fab324",
+ "key": "c4a3b7a5",
  "stars": 26,
- "contributions": 467,
- "repos": 29,
+ "contributions": 472,
+ "repos": 30,
  "followers": 112,
  "languages": [
   [
@@ -131,11 +131,15 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 8,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
@@ -252,6 +256,15 @@
    "fork": true,
    "stars": 1,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "learning-go",
+   "url": "https://github.com/mdtaha-dev/learning-go",
+   "text": "Learning Go basics from \"A Tour of Go documentation\"",
+   "fork": false,
+   "stars": 0,
+   "language": "Go",
    "topics": []
   },
   {
