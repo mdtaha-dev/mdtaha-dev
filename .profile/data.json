@@ -1,5 +1,5 @@
 {
- "key": "efabf29",
+ "key": "54f66108",
  "stars": 26,
  "contributions": 490,
  "repos": 30,
@@ -133,9 +133,13 @@
    {
     "c": 4,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
