@@ -1,9 +1,9 @@
 {
- "key": "8c301eb4",
+ "key": "3429d0d9",
  "stars": 26,
- "contributions": 505,
- "repos": 30,
- "followers": 130,
+ "contributions": 511,
+ "repos": 31,
+ "followers": 127,
  "languages": [
   [
    "JavaScript",
@@ -11,7 +11,7 @@
   ],
   [
    "TypeScript",
-   248875
+   248901
   ],
   [
    "Jupyter Notebook",
@@ -23,7 +23,7 @@
   ],
   [
    "Python",
-   84872
+   84974
   ],
   [
    "HTML",
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 6,
     "day": 23,
     "today": true
    },
@@ -136,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 3,
   "longest": 21
  },
  "pins": [
@@ -248,6 +248,15 @@
    "fork": true,
    "stars": 1,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "ai-engineering-from-scratch",
+   "url": "https://github.com/mdtaha-dev/ai-engineering-from-scratch",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
    "topics": []
   },
   {
