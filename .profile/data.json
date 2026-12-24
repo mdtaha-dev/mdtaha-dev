@@ -1,9 +1,9 @@
 {
- "key": "58aad073",
- "stars": 26,
- "contributions": 523,
+ "key": "5af04c35",
+ "stars": 27,
+ "contributions": 534,
  "repos": 31,
- "followers": 127,
+ "followers": 128,
  "languages": [
   [
    "JavaScript",
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 15,
     "day": 24,
     "today": true
    },
@@ -149,7 +149,7 @@
    "url": "https://github.com/mdtaha-dev/Vibekit-Studio",
    "text": "VibeKit Studio is a creative page builder that lets you pick from 6 design themes, build a structured mini-site with a live editor, and publish it to a public URL in one click.",
    "fork": false,
-   "stars": 6,
+   "stars": 7,
    "language": "JavaScript",
    "topics": []
   },
@@ -201,6 +201,15 @@
  ],
  "all": [
   {
+   "name": "Vibekit-Studio",
+   "url": "https://github.com/mdtaha-dev/Vibekit-Studio",
+   "text": "VibeKit Studio is a creative page builder that lets you pick from 6 design themes, build a structured mini-site with a live editor, and publish it to a public URL in one click.",
+   "fork": false,
+   "stars": 7,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
    "name": "Threat-Intelligence-Research-Agent",
    "url": "https://github.com/mdtaha-dev/Threat-Intelligence-Research-Agent",
    "text": "Autonomous threat intelligence agent that queries MITRE ATT&CK and NVD APIs using a LangChain ReAct loop to research CVEs and attack techniques without manual input. Built with LLaMA 3.3 70B via Groq, deployed on Streamlit.",
@@ -215,15 +224,6 @@
    "text": "SecureScope is an AI-powered security log analyzer built with React, FastAPI, and Groq AI. Users paste raw SSH/auth server logs and receive an instant structured threat report, including flagged suspicious events, severity scores, attack classifications, and plain-English recommendations. Built as a portfolio project targeting SOC Analyst roles.",
    "fork": false,
    "stars": 7,
-   "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "Vibekit-Studio",
-   "url": "https://github.com/mdtaha-dev/Vibekit-Studio",
-   "text": "VibeKit Studio is a creative page builder that lets you pick from 6 design themes, build a structured mini-site with a live editor, and publish it to a public URL in one click.",
-   "fork": false,
-   "stars": 6,
    "language": "JavaScript",
    "topics": []
   },
