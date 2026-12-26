@@ -1,7 +1,7 @@
 {
- "key": "3c809d63",
+ "key": "186059e8",
  "stars": 27,
- "contributions": 542,
+ "contributions": 548,
  "repos": 32,
  "followers": 130,
  "languages": [
@@ -15,7 +15,7 @@
   ],
   [
    "TypeScript",
-   304306
+   321008
   ],
   [
    "Jupyter Notebook",
@@ -23,7 +23,7 @@
   ],
   [
    "Python",
-   150289
+   217529
   ],
   [
    "CSS",
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 4,
+    "c": 10,
     "day": 26,
     "today": true
    }
@@ -180,30 +180,12 @@
    "topics": []
   },
   {
-   "name": "Youtube-To-Spotify-Converter",
-   "url": "https://github.com/mdtaha-dev/Youtube-To-Spotify-Converter",
+   "name": "MakerMemo",
+   "url": "https://github.com/mdtaha-dev/MakerMemo",
    "text": "",
    "fork": false,
    "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "Hacker-Themed-To-Do",
-   "url": "https://github.com/mdtaha-dev/Hacker-Themed-To-Do",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "TypeScript",
-   "topics": []
-  },
-  {
-   "name": "QuizNow",
-   "url": "https://github.com/mdtaha-dev/QuizNow",
-   "text": "",
-   "fork": false,
-   "stars": 3,
-   "language": "JavaScript",
+   "language": "HTML",
    "topics": []
   }
  ],
