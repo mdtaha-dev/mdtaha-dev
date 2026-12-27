@@ -1,33 +1,33 @@
 {
- "key": "5e5bfbc7",
+ "key": "7cdb83c7",
  "stars": 27,
- "contributions": 548,
+ "contributions": 558,
  "repos": 32,
  "followers": 130,
  "languages": [
   [
    "HTML",
-   4980006
+   5315365
   ],
   [
    "JavaScript",
-   393722
+   394953
   ],
   [
    "TypeScript",
-   321008
+   390075
+  ],
+  [
+   "Python",
+   283885
   ],
   [
    "Jupyter Notebook",
    229349
   ],
   [
-   "Python",
-   217529
-  ],
-  [
    "CSS",
-   104010
+   106874
   ],
   [
    "EJS",
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 10,
     "day": 27,
     "today": true
    },
@@ -124,10 +124,19 @@
   ]
  ],
  "streak": {
-  "current": 6,
+  "current": 7,
   "longest": 21
  },
  "pins": [
+  {
+   "name": "MakerMemo",
+   "url": "https://github.com/mdtaha-dev/MakerMemo",
+   "text": "Voice-first build-in-public companion for developers and indie founders. Speak a short update and get LinkedIn and X drafts backed by your real work, powered by Sarvam Saaras v4 and Sarvam 105B.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
   {
    "name": "Vibekit-Studio",
    "url": "https://github.com/mdtaha-dev/Vibekit-Studio",
@@ -153,15 +162,6 @@
    "fork": false,
    "stars": 7,
    "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "MakerMemo",
-   "url": "https://github.com/mdtaha-dev/MakerMemo",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
    "topics": []
   }
  ],
@@ -223,7 +223,7 @@
   {
    "name": "MakerMemo",
    "url": "https://github.com/mdtaha-dev/MakerMemo",
-   "text": "",
+   "text": "Voice-first build-in-public companion for developers and indie founders. Speak a short update and get LinkedIn and X drafts backed by your real work, powered by Sarvam Saaras v4 and Sarvam 105B.",
    "fork": false,
    "stars": 0,
    "language": "HTML",
