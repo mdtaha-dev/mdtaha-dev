@@ -1,9 +1,9 @@
 {
- "key": "9f73abcd",
- "stars": 28,
- "contributions": 577,
+ "key": "7e566018",
+ "stars": 46,
+ "contributions": 581,
  "repos": 32,
- "followers": 126,
+ "followers": 131,
  "languages": [
   [
    "HTML",
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 4,
     "day": 30,
     "today": true
    },
@@ -136,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 9,
+  "current": 10,
   "longest": 21
  },
  "pins": [
@@ -145,7 +145,7 @@
    "url": "https://github.com/mdtaha-dev/MakerMemo",
    "text": "Voice-first build-in-public companion for developers and indie founders. Speak a short update and get LinkedIn and X drafts backed by your real work, powered by Sarvam Saaras v4 and Sarvam 105B.",
    "fork": false,
-   "stars": 1,
+   "stars": 16,
    "language": "HTML",
    "topics": []
   },
@@ -154,7 +154,7 @@
    "url": "https://github.com/mdtaha-dev/Vibekit-Studio",
    "text": "VibeKit Studio is a creative page builder that lets you pick from 6 design themes, build a structured mini-site with a live editor, and publish it to a public URL in one click.",
    "fork": false,
-   "stars": 7,
+   "stars": 8,
    "language": "JavaScript",
    "topics": []
   },
@@ -163,7 +163,7 @@
    "url": "https://github.com/mdtaha-dev/SecureScope",
    "text": "SecureScope is an AI-powered security log analyzer built with React, FastAPI, and Groq AI. Users paste raw SSH/auth server logs and receive an instant structured threat report, including flagged suspicious events, severity scores, attack classifications, and plain-English recommendations. Built as a portfolio project targeting SOC Analyst roles.",
    "fork": false,
-   "stars": 7,
+   "stars": 8,
    "language": "JavaScript",
    "topics": []
   },
@@ -172,18 +172,27 @@
    "url": "https://github.com/mdtaha-dev/Threat-Intelligence-Research-Agent",
    "text": "Autonomous threat intelligence agent that queries MITRE ATT&CK and NVD APIs using a LangChain ReAct loop to research CVEs and attack techniques without manual input. Built with LLaMA 3.3 70B via Groq, deployed on Streamlit.",
    "fork": false,
-   "stars": 7,
+   "stars": 8,
    "language": "Python",
    "topics": []
   }
  ],
  "all": [
   {
+   "name": "MakerMemo",
+   "url": "https://github.com/mdtaha-dev/MakerMemo",
+   "text": "Voice-first build-in-public companion for developers and indie founders. Speak a short update and get LinkedIn and X drafts backed by your real work, powered by Sarvam Saaras v4 and Sarvam 105B.",
+   "fork": false,
+   "stars": 16,
+   "language": "HTML",
+   "topics": []
+  },
+  {
    "name": "Vibekit-Studio",
    "url": "https://github.com/mdtaha-dev/Vibekit-Studio",
    "text": "VibeKit Studio is a creative page builder that lets you pick from 6 design themes, build a structured mini-site with a live editor, and publish it to a public URL in one click.",
    "fork": false,
-   "stars": 7,
+   "stars": 8,
    "language": "JavaScript",
    "topics": []
   },
@@ -192,7 +201,7 @@
    "url": "https://github.com/mdtaha-dev/Threat-Intelligence-Research-Agent",
    "text": "Autonomous threat intelligence agent that queries MITRE ATT&CK and NVD APIs using a LangChain ReAct loop to research CVEs and attack techniques without manual input. Built with LLaMA 3.3 70B via Groq, deployed on Streamlit.",
    "fork": false,
-   "stars": 7,
+   "stars": 8,
    "language": "Python",
    "topics": []
   },
@@ -201,7 +210,7 @@
    "url": "https://github.com/mdtaha-dev/SecureScope",
    "text": "SecureScope is an AI-powered security log analyzer built with React, FastAPI, and Groq AI. Users paste raw SSH/auth server logs and receive an instant structured threat report, including flagged suspicious events, severity scores, attack classifications, and plain-English recommendations. Built as a portfolio project targeting SOC Analyst roles.",
    "fork": false,
-   "stars": 7,
+   "stars": 8,
    "language": "JavaScript",
    "topics": []
   },
@@ -221,15 +230,6 @@
    "fork": false,
    "stars": 3,
    "language": "JavaScript",
-   "topics": []
-  },
-  {
-   "name": "MakerMemo",
-   "url": "https://github.com/mdtaha-dev/MakerMemo",
-   "text": "Voice-first build-in-public companion for developers and indie founders. Speak a short update and get LinkedIn and X drafts backed by your real work, powered by Sarvam Saaras v4 and Sarvam 105B.",
-   "fork": false,
-   "stars": 1,
-   "language": "HTML",
    "topics": []
   },
   {
