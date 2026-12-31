@@ -1,17 +1,17 @@
 {
- "key": "9ba88f8f",
+ "key": "ee3c8770",
  "stars": 47,
- "contributions": 589,
- "repos": 32,
+ "contributions": 592,
+ "repos": 33,
  "followers": 133,
  "languages": [
   [
    "HTML",
-   5316361
+   5737062
   ],
   [
    "TypeScript",
-   441809
+   540421
   ],
   [
    "JavaScript",
@@ -27,7 +27,7 @@
   ],
   [
    "CSS",
-   117136
+   121118
   ],
   [
    "EJS",
@@ -131,11 +131,15 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 8,
     "day": 31,
     "today": true
    },
-   null,
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
    null
   ]
  ],
@@ -243,6 +247,15 @@
    "fork": true,
    "stars": 1,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "Portfolio-WebsiteV2",
+   "url": "https://github.com/mdtaha-dev/Portfolio-WebsiteV2",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
    "topics": []
   },
   {
